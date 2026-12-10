@@ -19,7 +19,9 @@
 - [ ] Eine Suchmaschine die die schönen Dinge findet
 - [ ] Mit einem einzigen  Ladegerät alle Geräte laden
 - [ ] Menschen die diesen Beruf lieben
-- [ ] Eine komplett offene, echte Alternative zu Google Maps
+- [ ] Eine komplett offene, echte Alternative zu Google Maps.
 - [ ] Dass die kleinen Firmen nicht sterben
 - [ ] Ein Messenger mit dem ich über alle Kanäle (Whatsapp, SMS, Mail, Matrix) kommunizieren kann
-- [ ] Ein Cross-Platform App um webapps als native apps zu tarnen 
+- [ ] Ein Cross-Platform App um webapps als native apps zu tarnen
+- [ ] Ein Velolicht das nicht ständig geladen werden muss.
+- [ ] Einen Cross-Platform, Open-Source Markdown What you see is what you mean editor ohne electron
