@@ -1,0 +1,8 @@
+# README.md must stay in the image: it is the wish list the app renders
+.git
+.venv
+.kamal
+.env
+config
+__pycache__
+**/.DS_Store

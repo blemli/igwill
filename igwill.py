@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 
 from flask import Flask,render_template,send_from_directory
 import re
@@ -23,6 +23,14 @@ def main():
 @app.route('/style.css')
 def style():
     return send_from_directory('static', 'style.css')
+
+@app.route('/favicon.svg')
+def favicon():
+    return send_from_directory('static', 'favicon.svg')
+
+@app.route("/up")
+def up():
+    return "OK", 200
 
 if __name__=="__main__":
     app.run("0.0.0.0",5000)

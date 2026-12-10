@@ -25,3 +25,13 @@
 - [ ] Ein Cross-Platform App um webapps als native apps zu tarnen
 - [ ] Ein Velolicht das nicht ständig geladen werden muss.
 - [ ] Einen Cross-Platform, Open-Source Markdown What you see is what you mean editor ohne electron
+
+## deploy
+
+```bash
+gh repo clone blemli/igwill
+cd igwill
+kamal setup   # first time only, afterwards: kamal deploy
+```
+
+DNS: `igwill.problem.li` → webhost. The wish list above is baked into the image — redeploy after editing it.
